@@ -1,4 +1,4 @@
-const CACHE_NAME = 'estrack-v36';
+const CACHE_NAME = 'estrack-v37';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
